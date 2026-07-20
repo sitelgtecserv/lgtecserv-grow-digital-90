@@ -174,7 +174,7 @@ const ProductDetail = () => {
     if (!product) return;
     const currentUrl = window.location.href;
     const message = `Olá LG TecServ! Vi o produto *${product.name}* (${product.price.toLocaleString('pt-MZ', { style: 'currency', currency: 'MZN' })}) no vosso site e gostaria de obter mais informações sobre a compra ou entrega.\n\nLink do produto: ${currentUrl}`;
-    window.open(`https://wa.me/258869824047?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/258869100005?text=${encodeURIComponent(message)}`, '_blank');
   };
 
   if (loading) {
@@ -490,7 +490,7 @@ const ProductDetail = () => {
                   onClick={() => {
                     if (!product) return;
                     const message = `Olá! Gostaria de falar com o Engenheiro de Plantão para uma consultoria técnica sobre o produto *${product.name}*.\n\nLink: ${window.location.href}`;
-                    window.open(`https://wa.me/258869824047?text=${encodeURIComponent(message)}`, '_blank');
+                    window.open(`https://wa.me/258869100005?text=${encodeURIComponent(message)}`, '_blank');
                   }}
                 >
                   Consultar

@@ -23,7 +23,7 @@ import {
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/seo/SEOHead";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { generateServiceData, organizationData } from "@/utils/seoData";
+import { generateServiceData, organizationData, faqData } from "@/utils/seoData";
 import { mainServices } from "@/data/servicesData";
 
 const Services = () => {
@@ -83,6 +83,23 @@ const Services = () => {
     })
   );
 
+  const servicesFaq = [
+    {
+      question: "Quais serviços a LG TecServ oferece?",
+      answer: "Oferecemos soluções digitais como Criação de Sites, Gestão de Redes Sociais, Tráfego Pago e Design Gráfico, além de serviços técnicos como Instalações Elétricas e Topografia."
+    },
+    {
+      question: "Como posso solicitar um orçamento?",
+      answer: "Você pode solicitar um orçamento gratuito preenchendo o formulário de contato no nosso site ou falando diretamente com a nossa equipe pelo WhatsApp."
+    },
+    {
+      question: "A LG TecServ atende em toda Moçambique?",
+      answer: "Nossos serviços digitais (Criação de Sites, Marketing Digital) atendem todo o país e o exterior. Serviços presenciais como Instalações Elétricas e Topografia estão disponíveis prioritariamente em Maputo e Matola."
+    }
+  ];
+
+  const faqStructuredData = faqData(servicesFaq);
+
   return (
     <>
       <SEOHead
@@ -92,7 +109,7 @@ const Services = () => {
         image="https://www.lgtecserv.com/lovable-uploads/consultoria-marketing-banner.webp"
         url="https://www.lgtecserv.com/servicos-lg-tecserv-mocambique"
         type="website"
-        structuredData={[organizationData, ...servicesStructuredData]}
+        structuredData={[organizationData, ...servicesStructuredData, faqStructuredData]}
       />
       <div className="min-h-screen">
         <Header />
@@ -158,7 +175,7 @@ const Services = () => {
                     
                     <div className="flex justify-center border-t pt-6">
                       <Button asChild className="bg-gradient-primary shadow-primary">
-                        <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
+                        <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
                           Solicitar Orçamento
                           <ArrowRight className="w-4 h-4 ml-2" />
                         </a>
@@ -276,7 +293,7 @@ const Services = () => {
                 asChild
                 className="text-base sm:text-lg px-6 sm:px-8 border-white text-white hover:bg-white hover:text-primary"
               >
-                <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
+                <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
                   Falar no WhatsApp
                 </a>
               </Button>

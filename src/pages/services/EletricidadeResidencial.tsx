@@ -167,7 +167,7 @@ const EletricidadeResidencial = () => {
                     asChild
                     className="bg-gradient-primary shadow-primary"
                   >
-                    <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20preciso%20de%20or%C3%A7amento%20para%20eletricidade%20residencial." target="_blank" rel="noopener noreferrer">
+                    <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20preciso%20de%20or%C3%A7amento%20para%20eletricidade%20residencial." target="_blank" rel="noopener noreferrer">
                       Orçamento Grátis
                       <Phone className="w-5 h-5 ml-2" />
                     </a>
@@ -325,7 +325,7 @@ const EletricidadeResidencial = () => {
                   asChild
                   className="text-lg px-8 bg-white text-primary hover:bg-white/90"
                 >
-                  <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20quero%20uma%20avalia%C3%A7%C3%A3o%20da%20minha%20instala%C3%A7%C3%A3o%20el%C3%A9trica%20residencial." target="_blank" rel="noopener noreferrer">
+                  <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20quero%20uma%20avalia%C3%A7%C3%A3o%20da%20minha%20instala%C3%A7%C3%A3o%20el%C3%A9trica%20residencial." target="_blank" rel="noopener noreferrer">
                     Avaliação Gratuita
                     <Phone className="w-5 h-5 ml-2" />
                   </a>

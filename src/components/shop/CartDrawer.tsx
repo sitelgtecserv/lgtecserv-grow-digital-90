@@ -5,7 +5,7 @@ import { useNavigate } from 'react-router-dom';
 import { ShoppingBag, Trash2, MessageCircle } from 'lucide-react';
 import { EmptyState } from './EmptyState';
 
-const WHATSAPP_NUMBER = '258869824047';
+const WHATSAPP_NUMBER = '258869100005';
 
 interface CartDrawerProps {
   open: boolean;

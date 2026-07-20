@@ -24,7 +24,7 @@ const Footer = () => {
               <MapPin className="w-5 h-5 ml-2" />
             </Link>
             <a 
-              href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" 
+              href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" 
               target="_blank" 
               rel="noopener noreferrer"
               className="inline-flex items-center px-8 py-4 border-2 border-white/30 text-white hover:bg-white/10 font-semibold rounded-lg transition-all duration-300 hover:scale-105"
@@ -39,7 +39,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="space-y-6">
             <div className="flex items-center">
-              <img src={logoUrl} alt="LG TecServ" className="h-10 w-auto brightness-0 invert" />
+              <img src={logoUrl} alt="Logotipo LG TecServ" width="160" height="40" className="h-10 w-auto brightness-0 invert" loading="lazy" />
             </div>
             <p className="text-sm text-white/90 leading-relaxed">
               Soluções digitais inovadoras para empresas que querem crescer e se destacar no mercado competitivo.
@@ -49,6 +49,7 @@ const Footer = () => {
                 href="https://web.facebook.com/profile.php?id=61570482453286" 
                 target="_blank" 
                 rel="noopener noreferrer" 
+                aria-label="Página do Facebook da LG TecServ"
                 className="p-3 rounded-lg bg-white/10 text-white hover:bg-white hover:text-black hover:scale-110 transition-all duration-300 min-w-[44px] min-h-[44px] inline-flex items-center justify-center"
               >
                 <Facebook className="w-5 h-5" />
@@ -57,6 +58,7 @@ const Footer = () => {
                 href="https://www.instagram.com/lgtecserv/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
+                aria-label="Perfil do Instagram da LG TecServ"
                 className="p-3 rounded-lg bg-white/10 text-white hover:bg-white hover:text-black hover:scale-110 transition-all duration-300 min-w-[44px] min-h-[44px] inline-flex items-center justify-center"
               >
                 <Instagram className="w-5 h-5" />
@@ -65,6 +67,7 @@ const Footer = () => {
                 href="https://www.linkedin.com/in/lg-tecserv-112b20349/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
+                aria-label="Página do LinkedIn da LG TecServ"
                 className="p-3 rounded-lg bg-white/10 text-white hover:bg-white hover:text-black hover:scale-110 transition-all duration-300 min-w-[44px] min-h-[44px] inline-flex items-center justify-center"
               >
                 <Linkedin className="w-5 h-5" />
@@ -208,7 +211,7 @@ const Footer = () => {
                 <div className="space-y-1">
                   <p className="text-sm font-medium text-white">Telefones</p>
                   <p className="text-xs text-white/80">+258 84 1524 822</p>
-                  <p className="text-xs text-white/80">+258 869 824 047</p>
+                  <p className="text-xs text-white/80">+258 86 91 00005</p>
                 </div>
               </div>
               <div className="flex items-center space-x-3 p-3 rounded-lg bg-white/5 hover:bg-white/10 transition-colors duration-300">
@@ -230,6 +233,24 @@ const Footer = () => {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Locais Atendidos */}
+        <div className="border-t border-white/10 pt-8 mb-8">
+          <h3 className="text-lg font-bold text-white flex items-center justify-center md:justify-start mb-6">
+            Locais Atendidos
+            <div className="ml-2 w-8 h-0.5 bg-white rounded-full"></div>
+          </h3>
+          <div className="flex flex-wrap justify-center md:justify-start gap-3 md:gap-4 text-xs md:text-sm">
+            <Link to="/servicos/criacao-desenvolvimento-sites-profissionais-mocambique/local/maputo" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Criação de Sites em Maputo</Link>
+            <Link to="/servicos/criacao-desenvolvimento-sites-profissionais-mocambique/local/matola" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Criação de Sites na Matola</Link>
+            <Link to="/servicos/instalacoes-eletricas-profissionais-mocambique/local/maputo" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Eletricista em Maputo</Link>
+            <Link to="/servicos/instalacoes-eletricas-profissionais-mocambique/local/matola" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Eletricista na Matola</Link>
+            <Link to="/servicos/gestao-trafego-pago-marketing-digital-mocambique/local/maputo" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Tráfego Pago em Maputo</Link>
+            <Link to="/servicos/servicos-topograficos-profissionais-maputo-mocambique/local/maputo" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Topografia em Maputo</Link>
+            <Link to="/servicos/design-grafico-profissional-mocambique/local/maputo" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Design Gráfico em Maputo</Link>
+            <Link to="/servicos/construcao-civil-mocambique/local/maputo" className="px-4 py-2 bg-white/5 hover:bg-white/10 rounded-full transition-colors text-white/90 hover:text-white">Construção Civil em Maputo</Link>
           </div>
         </div>
 

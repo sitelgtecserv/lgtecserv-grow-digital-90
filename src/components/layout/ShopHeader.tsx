@@ -39,7 +39,7 @@ export const ShopHeader = ({ onCartOpen, onSearchOpen }: ShopHeaderProps) => {
         {/* Desktop Header */}
         <div className="hidden md:flex items-center justify-between">
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigate('/loja')}>
-            <img src={LOGO_URL} alt="LG TecServ" className="h-9 w-9 rounded-lg object-contain" />
+            <img src={LOGO_URL} alt="Logotipo LG TecServ" width="36" height="36" className="h-9 w-9 rounded-lg object-contain" />
             <div>
               <h1 className="text-xl font-bold">LG TecServ</h1>
               <p className="text-xs text-muted-foreground">Loja Online</p>
@@ -94,14 +94,14 @@ export const ShopHeader = ({ onCartOpen, onSearchOpen }: ShopHeaderProps) => {
         <div className="md:hidden flex items-center justify-between">
           <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
+              <Button variant="ghost" size="icon" aria-label="Menu principal da loja">
                 <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
             <SheetContent side="left">
               <div className="flex flex-col gap-4 mt-8">
                 <div className="flex items-center gap-3 pb-4 border-b">
-                  <img src={LOGO_URL} alt="LG TecServ" className="h-8 w-8 rounded-lg object-contain" />
+                  <img src={LOGO_URL} alt="Logotipo LG TecServ" width="32" height="32" className="h-8 w-8 rounded-lg object-contain" />
                   {user ? (
                     <div>
                       <p className="font-semibold truncate max-w-[150px] sm:max-w-none">{user.email}</p>
@@ -196,13 +196,13 @@ export const ShopHeader = ({ onCartOpen, onSearchOpen }: ShopHeaderProps) => {
           </Sheet>
 
           <div className="flex items-center gap-2 cursor-pointer" onClick={() => navigate('/loja')}>
-            <img src={LOGO_URL} alt="LG TecServ" className="h-7 w-7 rounded-lg object-contain" />
+            <img src={LOGO_URL} alt="Logotipo LG TecServ" width="28" height="28" className="h-7 w-7 rounded-lg object-contain" />
             <h1 className="text-lg font-bold">LG TecServ</h1>
           </div>
 
           <div className="flex items-center gap-1">
             {onSearchOpen && (
-              <Button variant="ghost" size="icon" onClick={onSearchOpen}>
+              <Button variant="ghost" size="icon" onClick={onSearchOpen} aria-label="Procurar produtos">
                 <Search className="h-5 w-5" />
               </Button>
             )}
@@ -212,6 +212,7 @@ export const ShopHeader = ({ onCartOpen, onSearchOpen }: ShopHeaderProps) => {
                 size="icon"
                 onClick={handleCartClick}
                 className="relative"
+                aria-label="Carrinho de compras"
               >
                 <ShoppingBag className="h-5 w-5" />
                 <Badge

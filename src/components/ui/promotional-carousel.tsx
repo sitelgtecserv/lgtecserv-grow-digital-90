@@ -35,7 +35,7 @@ const PromotionalCarousel = () => {
 
   const generateWhatsAppUrl = (message: string) => {
     const encodedMessage = encodeURIComponent(message);
-    return `https://api.whatsapp.com/send?phone=258869824047&text=${encodedMessage}`;
+    return `https://api.whatsapp.com/send?phone=258869100005&text=${encodedMessage}`;
   };
 
   return (

@@ -19,7 +19,7 @@ interface Order {
   created_at: string;
 }
 
-const WHATSAPP_NUMBER = '258869824047';
+const WHATSAPP_NUMBER = '258869100005';
 
 // Componente de progresso de fidelidade
 const LoyaltyProgress = ({ completedOrders }: { completedOrders: number }) => {

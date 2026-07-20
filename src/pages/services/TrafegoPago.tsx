@@ -142,7 +142,7 @@ const TrafegoPago = () => {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-primary transition-all duration-300">
-                <a href="https://wa.me/258869824047" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/258869100005" target="_blank" rel="noopener noreferrer">
                   Falar com Especialista
                 </a>
               </Button>
@@ -344,7 +344,7 @@ const TrafegoPago = () => {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-primary transition-all duration-300">
-                <a href="https://wa.me/258869824047" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/258869100005" target="_blank" rel="noopener noreferrer">
                   Falar com Especialista
                 </a>
               </Button>

@@ -55,7 +55,7 @@ export const AiAssistant = () => {
       return stripMarkdown(raw);
     } catch (err: any) {
       console.error('Erro IA:', err);
-      return `Peço desculpa, ocorreu um erro. 😊 Fale com a nossa equipa:\n\n📱 WhatsApp: ${WHATSAPP_LINK}\n📞 +258 86 982 4047`;
+      return `Peço desculpa, ocorreu um erro. 😊 Fale com a nossa equipa:\n\n📱 WhatsApp: ${WHATSAPP_LINK}\n📞 +258 86 91 00005`;
     }
   };
 

@@ -17,7 +17,7 @@ import { useToast } from '@/hooks/use-toast';
 import { z } from 'zod';
 import { metaPixel } from '@/utils/metaPixel';
 
-const WHATSAPP_NUMBER = '258869824047';
+const WHATSAPP_NUMBER = '258869100005';
 
 const checkoutSchema = z.object({
   customer_name: z.string().trim().min(3, 'Nome deve ter pelo menos 3 caracteres').max(100),

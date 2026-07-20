@@ -69,7 +69,7 @@ const LocalSEO = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Button asChild size="lg" className="bg-gradient-primary shadow-primary text-lg px-8 py-6 w-full sm:w-auto">
-                  <a href={`https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20estou%20em%20${city}%20e%20tenho%20interesse%20em%20${service.title}.%20Pode%20ajudar-me%3F`} target="_blank" rel="noopener noreferrer">
+                  <a href={`https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20estou%20em%20${city}%20e%20tenho%20interesse%20em%20${service.title}.%20Pode%20ajudar-me%3F`} target="_blank" rel="noopener noreferrer">
                     Pedir Orçamento Grátis
                     <ArrowRight className="w-5 h-5 ml-2" />
                   </a>

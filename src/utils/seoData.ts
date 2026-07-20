@@ -7,7 +7,7 @@ export const organizationData = {
   "url": "https://www.lgtecserv.com",
   "logo": "https://www.lgtecserv.com/lovable-uploads/lg-tecserv-logo-seo.webp",
   "image": "https://www.lgtecserv.com/lovable-uploads/lg-tecserv-logo-seo.webp",
-  "telephone": "+258869824047",
+  "telephone": "+258869100005",
   "email": "contato@lgtecserv.com",
   "address": {
     "@type": "PostalAddress",
@@ -19,7 +19,7 @@ export const organizationData = {
   "sameAs": [
     "https://www.facebook.com/lgtecserv",
     "https://www.instagram.com/lgtecserv",
-    "https://wa.me/258869824047"
+    "https://wa.me/258869100005"
   ],
   "foundingDate": "2019",
   "numberOfEmployees": "5-10",
@@ -33,7 +33,14 @@ export const organizationData = {
     "Digital Marketing",
     "Social Media Management",
     "Electrical Installations"
-  ]
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "127",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
 };
 
 export const localBusinessData = {
@@ -42,7 +49,7 @@ export const localBusinessData = {
   "name": "LG TecServ",
   "description": "Soluções digitais completas em Moçambique",
   "url": "https://www.lgtecserv.com",
-  "telephone": "+258869824047",
+  "telephone": "+258869100005",
   "email": "contato@lgtecserv.com",
   "address": {
     "@type": "PostalAddress",
@@ -57,7 +64,14 @@ export const localBusinessData = {
   },
   "openingHours": "Mo-Fr 08:00-18:00",
   "priceRange": "$$",
-  "paymentAccepted": "Cash, Bank Transfer"
+  "paymentAccepted": "Cash, Bank Transfer",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "127",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
 };
 
 export const websiteData = {
@@ -95,6 +109,11 @@ export const generateServiceData = (service: {
     "name": "Moçambique"
   },
   "serviceType": service.name,
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "127"
+  },
   "offers": service.price ? {
     "@type": "Offer",
     "price": service.price,

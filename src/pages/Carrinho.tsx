@@ -22,7 +22,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 
-const WHATSAPP_NUMBER = '258869824047';
+const WHATSAPP_NUMBER = '258869100005';
 
 const Carrinho = () => {
   const { cart, coupon, removeFromCart, updateQuantity, clearCart, getCartTotal, applyCoupon, removeCoupon, getDiscount, getFinalTotal } = useCart();

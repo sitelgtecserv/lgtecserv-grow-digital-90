@@ -343,8 +343,8 @@ const Documentacao = () => {
                         <div className="flex flex-col items-center text-center p-6 rounded-lg bg-muted/50">
                           <Phone className="w-8 h-8 text-primary mb-3" />
                           <p className="font-medium text-foreground mb-1">WhatsApp</p>
-                          <a href="https://api.whatsapp.com/send?phone=258869824047" className="text-sm text-primary hover:underline">
-                            +258 869 824 047
+                          <a href="https://api.whatsapp.com/send?phone=258869100005" className="text-sm text-primary hover:underline">
+                            +258 86 91 00005
                           </a>
                         </div>
                         
@@ -483,7 +483,7 @@ const Documentacao = () => {
                   asChild
                 >
                   <a 
-                    href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20dúvidas%20sobre%20a%20documentação." 
+                    href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20dúvidas%20sobre%20a%20documentação." 
                     target="_blank" 
                     rel="noopener noreferrer"
                   >

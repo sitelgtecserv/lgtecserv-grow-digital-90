@@ -17,8 +17,8 @@ const Contact = () => {
       icon: <Phone className="w-8 h-8" />,
       title: "Telefones",
       subtitle: "Ligue agora",
-      details: ["+258 84 1524 822", "+258 869 824 047"],
-      action: "tel:+258869824047",
+      details: ["+258 84 1524 822", "+258 86 91 00005"],
+      action: "tel:+258869100005",
       color: "text-blue-500"
     },
     {
@@ -33,8 +33,8 @@ const Contact = () => {
       icon: <MessageCircle className="w-8 h-8" />,
       title: "WhatsApp",
       subtitle: "Resposta imediata",
-      details: ["+258 869 824 047"],
-      action: "https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F",
+      details: ["+258 86 91 00005"],
+      action: "https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F",
       color: "text-emerald-500"
     },
     {
@@ -108,7 +108,7 @@ const Contact = () => {
                 size="lg" 
                 className="bg-gradient-primary shadow-primary hover:shadow-lg transform hover:scale-105 transition-all duration-300 px-6 sm:px-8 py-4 sm:py-6 text-base sm:text-lg"
               >
-                <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20gostaria%20de%20discutir%20um%20projeto." target="_blank" rel="noopener noreferrer">
+                <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20gostaria%20de%20discutir%20um%20projeto." target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-5 h-5 mr-2" />
                   Falar no WhatsApp
                 </a>
@@ -119,7 +119,7 @@ const Contact = () => {
                 variant="outline"
                 className="border-2 border-primary/20 hover:border-primary/40 hover:bg-primary/5 px-6 sm:px-8 py-4 sm:py-6 text-base sm:text-lg"
               >
-                <a href="tel:+258869824047">
+                <a href="tel:+258869100005">
                   <Phone className="w-5 h-5 mr-2" />
                   Ligar Agora
                 </a>
@@ -235,7 +235,7 @@ const Contact = () => {
                       </p>
                       <p className="flex items-center gap-2">
                         <Phone className="w-4 h-4 text-muted-foreground" />
-                        +258 869 824 047
+                        +258 86 91 00005
                       </p>
                       <p className="flex items-center gap-2">
                         <Clock className="w-4 h-4 text-muted-foreground" />
@@ -285,7 +285,7 @@ const Contact = () => {
                     size="sm"
                     className="border-emerald-500/30 text-emerald-600 hover:bg-emerald-50 hover:border-emerald-500"
                   >
-                    <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20gostaria%20de%20discutir%20um%20projeto%20digital." target="_blank" rel="noopener noreferrer">
+                    <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20gostaria%20de%20discutir%20um%20projeto%20digital." target="_blank" rel="noopener noreferrer">
                       Abrir WhatsApp
                     </a>
                   </Button>
@@ -301,8 +301,8 @@ const Contact = () => {
                     size="sm"
                     className="border-blue-500/30 text-blue-600 hover:bg-blue-50 hover:border-blue-500"
                   >
-                    <a href="tel:+258869824047">
-                      +258 869 824 047
+                    <a href="tel:+258869100005">
+                      +258 86 91 00005
                     </a>
                   </Button>
                 </div>
@@ -329,7 +329,7 @@ const Contact = () => {
                 size="lg" 
                 className="bg-gradient-primary shadow-primary hover:shadow-lg transform hover:scale-105 transition-all duration-300 px-6 sm:px-12 py-4 sm:py-6 text-base sm:text-lg w-full sm:w-auto"
               >
-                <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20gostaria%20de%20receber%20um%20or%C3%A7amento%20personalizado%20para%20o%20meu%20projeto." target="_blank" rel="noopener noreferrer">
+                <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20gostaria%20de%20receber%20um%20or%C3%A7amento%20personalizado%20para%20o%20meu%20projeto." target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-5 h-5 mr-2" />
                   Solicitar Orçamento Gratuito
                 </a>

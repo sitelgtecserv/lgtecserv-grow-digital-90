@@ -33,7 +33,9 @@ export const CookiesBanner = () => {
           <div className="flex items-start gap-4">
             <img 
               src="/lovable-uploads/lg-tecserv-logo-oficial.webp" 
-              alt="LG TecServ" 
+              alt="Logotipo LG TecServ" 
+              width="24"
+              height="24"
               className="h-6 w-6 mt-1 flex-shrink-0 object-contain hidden sm:block" 
             />
             <div className="flex-1">
@@ -73,6 +75,7 @@ export const CookiesBanner = () => {
               variant="ghost"
               size="icon"
               className="flex-shrink-0 h-11 w-11 sm:h-8 sm:w-8"
+              aria-label="Fechar aviso de cookies"
             >
               <X className="h-5 w-5 sm:h-4 sm:w-4" />
             </Button>

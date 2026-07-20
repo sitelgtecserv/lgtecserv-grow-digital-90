@@ -694,7 +694,7 @@ const Index = () => {
                   asChild
                   className="text-base sm:text-lg px-6 sm:px-10 py-3.5 sm:py-4 group transform hover:scale-105 transition-all duration-300"
                 >
-                  <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20quero%20uma%20consulta%20gratuita%20sobre%20marketing%20digital!" target="_blank" rel="noopener noreferrer">
+                  <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20quero%20uma%20consulta%20gratuita%20sobre%20marketing%20digital!" target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
                     WhatsApp Directo
                   </a>

@@ -47,16 +47,28 @@ const Header = () => {
     { name: "Segurança Eletrónica", href: "/servicos/seguranca-eletronica-mocambique" },
   ];
   const isActive = (path: string) => location.pathname === path;
-  return <header className="bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 w-full border-b shadow-sm">
+  return <header className="bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 w-full shadow-sm">
       {/* Top contact bar */}
-      
-
+      <div className="bg-primary text-primary-foreground py-2 px-4">
+        <div className="container mx-auto flex justify-center md:justify-start items-center text-xs md:text-sm">
+          <div className="flex items-center space-x-4 md:space-x-6">
+            <a href="tel:+258869100005" className="flex items-center hover:opacity-80 transition-opacity">
+              <Phone className="h-3 w-3 md:h-4 md:w-4 mr-1.5 md:mr-2" />
+              <span>+258 86 91 00005</span>
+            </a>
+            <a href="mailto:contato@lgtecserv.com" className="flex items-center hover:opacity-80 transition-opacity">
+              <Mail className="h-3 w-3 md:h-4 md:w-4 mr-1.5 md:mr-2" />
+              <span>contato@lgtecserv.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
       {/* Main navigation */}
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center">
-            <Link to="/" className="flex items-center space-x-2">
-              <img src={logoUrl} alt="LG TecServ" className="h-12 w-auto" />
+            <Link to="/" className="flex items-center space-x-2" aria-label="LG TecServ Página Inicial">
+              <img src={logoUrl} alt="Logotipo LG TecServ" width="160" height="48" className="h-12 w-auto" />
             </Link>
           </div>
 
@@ -121,14 +133,14 @@ const Header = () => {
               <Link to="/pagina-de-contato-lg-tecserv-mocambique">Orçamento Grátis</Link>
             </Button>
             <Button asChild className="bg-gradient-primary shadow-primary">
-              <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
+              <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
                 WhatsApp
               </a>
             </Button>
           </div>
 
           <div className="md:hidden">
-            <Button variant="ghost" size="icon" className="h-11 w-11" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            <Button variant="ghost" size="icon" className="h-11 w-11" onClick={() => setIsMenuOpen(!isMenuOpen)} aria-label="Alternar menu principal" aria-expanded={isMenuOpen}>
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
           </div>
@@ -179,7 +191,7 @@ const Header = () => {
                   </Link>
                 </Button>
                 <Button asChild size="default" className="bg-gradient-primary">
-                  <a href="https://api.whatsapp.com/send?phone=258869824047&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
+                  <a href="https://api.whatsapp.com/send?phone=258869100005&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20servi%C3%A7os.%20Pode%20me%20dar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">
                     WhatsApp
                   </a>
                 </Button>
