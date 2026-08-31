@@ -232,7 +232,7 @@ const Footer = () => {
                 </div>
                 <div className="space-y-1">
                   <p className="text-sm font-medium text-white">Telefones</p>
-                  <p className="text-xs text-white/80">+258 84 1524 822</p>
+                  <p className="text-xs text-white/80">+258 84 925 5551</p>
                   <p className="text-xs text-white/80">+258 86 91 00005</p>
                 </div>
               </div>

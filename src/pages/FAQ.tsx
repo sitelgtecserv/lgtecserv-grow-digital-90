@@ -26,7 +26,7 @@ const FAQ = () => {
         "name": "Como posso solicitar um orçamento?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Pode solicitar um orçamento através do nosso formulário de contacto no website, enviando um email para contato@lgtecserv.com ou ligando para +258 84 1524 822 / +258 86 91 00005. Responderemos em até 24 horas úteis."
+          "text": "Pode solicitar um orçamento através do nosso formulário de contacto no website, enviando um email para contato@lgtecserv.com ou ligando para +258 84 925 5551 / +258 86 91 00005. Responderemos em até 24 horas úteis."
         }
       },
       {
@@ -123,7 +123,7 @@ const FAQ = () => {
                         <ul className="list-disc pl-6 mt-2 space-y-1">
                           <li>Preenchendo o formulário de contacto no nosso website</li>
                           <li>Enviando um email para contato@lgtecserv.com</li>
-                          <li>Ligando para +258 84 1524 822 ou +258 86 91 00005</li>
+                          <li>Ligando para +258 84 925 5551 ou +258 86 91 00005</li>
                           <li>Através do WhatsApp (botão no canto inferior direito)</li>
                         </ul>
                         <p className="mt-2">Responderemos em até 24 horas úteis com um orçamento detalhado.</p>
@@ -337,7 +337,7 @@ const FAQ = () => {
                       <AccordionContent className="text-muted-foreground">
                         Sim! Temos serviço de atendimento para emergências elétricas. Em situações de risco 
                         (curtos-circuitos, quedas de energia, problemas graves), contacte-nos imediatamente 
-                        através do +258 84 1524 822. Avaliamos a urgência e enviamos uma equipe no menor tempo possível.
+                        através do +258 84 925 5551. Avaliamos a urgência e enviamos uma equipe no menor tempo possível.
                         <p className="mt-2">
                           <strong>Nota:</strong> Serviços de emergência fora do horário comercial podem ter custo adicional.
                         </p>
@@ -547,7 +547,7 @@ const FAQ = () => {
                       <p className="text-foreground font-semibold">Entre em contacto:</p>
                       <div className="space-y-2">
                         <p>📧 Email: <a href="mailto:lgtecserv@gmail.com" className="text-primary hover:underline">lgtecserv@gmail.com</a></p>
-                        <p>📱 Telefone: +258 84 1524 822 / +258 86 91 00005</p>
+                        <p>📱 Telefone: +258 84 925 5551 / +258 86 91 00005</p>
                         <p>💬 WhatsApp: Clique no botão no canto inferior direito</p>
                         <p>📍 Localização: Maputo, Moçambique</p>
                       </div>

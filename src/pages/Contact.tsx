@@ -17,7 +17,7 @@ const Contact = () => {
       icon: <Phone className="w-8 h-8" />,
       title: "Telefones",
       subtitle: "Ligue agora",
-      details: ["+258 84 1524 822", "+258 86 91 00005"],
+      details: ["+258 84 925 5551", "+258 86 91 00005"],
       action: "tel:+258869100005",
       color: "text-blue-500"
     },

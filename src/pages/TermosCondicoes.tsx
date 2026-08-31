@@ -129,7 +129,7 @@ const TermosCondicoes = () => {
                       <a href="mailto:contato@lgtecserv.com" className="text-primary hover:underline">
                         contato@lgtecserv.com
                       </a>{" "}
-                      ou pelos telefones +258 84 1524 822 / +258 86 91 00005.
+                      ou pelos telefones +258 84 925 5551 / +258 86 91 00005.
                     </p>
                   </div>
                 </Card>
