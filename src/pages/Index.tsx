@@ -42,7 +42,7 @@ import {
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/seo/SEOHead";
 import RelatedLinks from "@/components/ui/related-links";
-import { organizationData, websiteData } from "@/utils/seoData";
+import { organizationData, localBusinessData, websiteData, faqData } from "@/utils/seoData";
 const videoData = {
   "@context": "https://schema.org",
   "@type": "VideoObject",
@@ -271,16 +271,33 @@ const Index = () => {
     }
   ];
 
+  const homeFaqs = [
+    {
+      question: "Quais são os principais serviços digitais da LG TecServ?",
+      answer: "A LG TecServ oferece serviços de criação de websites e lojas online, desenvolvimento de sistemas web, gestão de tráfego pago (Google Ads e Meta Ads), gestão de redes sociais, design gráfico, serviços topográficos e instalações elétricas profissionais."
+    },
+    {
+      question: "A LG TecServ atende clientes no mercado internacional e em Portugal?",
+      answer: "Sim! Desenvolvemos projetos e prestamos serviços digitais remotamente para empresas em Portugal e mercados internacionais, com acompanhamento dedicado e orçamentos em EURO (€) ou Meticais (MT)."
+    },
+    {
+      question: "Como posso solicitar um orçamento de forma rápida?",
+      answer: "Pode contactar a nossa equipa diretamente pelo WhatsApp (+258 869 100 005), e-mail (contato@lgtecserv.com) ou através dos formulários de contacto no website. Apresentamos propostas detalhadas em 24 horas!"
+    }
+  ];
+
+  const homeFaqStructuredData = faqData(homeFaqs);
+
   return (
     <>
       <SEOHead
-        title="LG TecServ - Soluções Digitais Completas | Criação de Sites, Design e Marketing Digital"
-        description="LG TecServ oferece soluções completas em criação de sites, design gráfico, tráfego pago, gestão de redes sociais e consultoria de marketing em Moçambique. Faça seu negócio crescer!"
-        keywords="criação de sites, design gráfico, tráfego pago, gestão redes sociais, marketing digital, LG TecServ, Moçambique, soluções digitais, desenvolvimento web"
-        image="https://www.lgtecserv.com/lovable-uploads/lg-tecserv-logo-secundario.webp"
+        title="LG TecServ | Criação de Websites, Marketing Digital & Sistemas 🚀 (+258 869 100 005)"
+        description="Empresa especializada em criação de websites profissionais, marketing digital, tráfego pago e soluções tecnológicas em Moçambique e Portugal. Orçamento grátis em 24h: +258 869 100 005!"
+        keywords="criação de sites, criação de website moçambique, tráfego pago em moçambique, gestão redes sociais moçambique, publicidade google facebook moçambique, LG TecServ, Moçambique, Portugal"
+        image="https://www.lgtecserv.com/lovable-uploads/lg-tecserv-logo-seo.webp"
         url="https://www.lgtecserv.com/"
         type="website"
-        structuredData={[organizationData, websiteData, videoData]}
+        structuredData={[organizationData, localBusinessData, websiteData, videoData, homeFaqStructuredData]}
       />
       <div className="min-h-screen relative">
       <FloatingElements />
