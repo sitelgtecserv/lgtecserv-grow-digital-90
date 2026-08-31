@@ -9,6 +9,8 @@ export interface SEOConfig {
   type?: 'website' | 'article' | 'service' | 'product';
   structuredData?: any;
   noindex?: boolean;
+  locale?: string;
+  targetCountry?: string;
 }
 
 const LOCAL_BUSINESS_SCHEMA = {

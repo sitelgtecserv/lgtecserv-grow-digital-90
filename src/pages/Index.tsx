@@ -364,8 +364,8 @@ const Index = () => {
                   </p>
                   <p>
                     Hoje, somos orgulhosamente uma das empresas de referência em soluções 
-                    digitais em Moçambique, tendo ajudado centenas de empresas a crescer 
-                    e a destacar-se nos seus mercados.
+                    digitais em Moçambique, tendo ajudado centenas de empresas a crescer. 
+                    Expandimos agora a nossa atuação para mercados internacionais, com foco prioritário em <Link to="/internacional" className="text-primary font-semibold hover:underline">Portugal e empresas além-fronteiras 🇵🇹</Link>.
                   </p>
                 </div>
               </div>

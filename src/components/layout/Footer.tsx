@@ -112,6 +112,12 @@ const Footer = () => {
                   Vagas de Emprego
                 </Link>
               </li>
+              <li>
+                <Link to="/internacional" className="text-sm text-white/90 hover:text-white hover:translate-x-1 transition-all duration-300 flex items-center py-2 px-1 group">
+                  <span className="w-1 h-1 bg-white rounded-full mr-3 group-hover:w-2 transition-all duration-300"></span>
+                  Mercado Internacional 🇵🇹
+                </Link>
+              </li>
             </ul>
           </div>
 

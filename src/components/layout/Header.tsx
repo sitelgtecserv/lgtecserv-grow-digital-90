@@ -28,6 +28,9 @@ const Header = () => {
     name: "Vagas",
     href: "/vagas-de-emprego"
   }, {
+    name: "Internacional 🇵🇹",
+    href: "/internacional"
+  }, {
     name: "Contacto",
     href: "/pagina-de-contato-lg-tecserv-mocambique"
   }];

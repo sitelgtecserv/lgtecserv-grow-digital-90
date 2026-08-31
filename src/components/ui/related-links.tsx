@@ -35,6 +35,12 @@ const allPages: RelatedLink[] = [
     path: "/pagina-de-contato-lg-tecserv-mocambique",
     category: "empresa"
   },
+  {
+    title: "Mercado Internacional 🇵🇹",
+    description: "Serviços digitais para empresas em Portugal e além-fronteiras",
+    path: "/internacional",
+    category: "digital"
+  },
   // Serviços Digitais
   {
     title: "Criação de Sites",

@@ -24,6 +24,8 @@ export const FAQ = lazy(() => import('./pages/FAQ'));
 export const VagasDeEmprego = lazy(() => import('./pages/VagasDeEmprego'));
 export const ConstrucaoCivil = lazy(() => import('./pages/ConstrucaoCivil'));
 export const LocalSEO = lazy(() => import('./pages/LocalSEO'));
+export const Internacional = lazy(() => import('./pages/Internacional'));
+
 
 // Lazy load shop pages
 export const Auth = lazy(() => import('./pages/Auth'));

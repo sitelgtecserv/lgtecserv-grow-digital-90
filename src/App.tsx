@@ -46,7 +46,8 @@ import {
   MemberProfile,
   VagasDeEmprego,
   ConstrucaoCivil,
-  LocalSEO
+  LocalSEO,
+  Internacional
 } from "./App.lazy";
 
 const queryClient = new QueryClient();
@@ -84,6 +85,7 @@ const AppContent = () => {
         <Route path="/faq" element={<FAQ />} />
         <Route path="/documentacao-oficial-lg-tecserv" element={<Documentacao />} />
         <Route path="/vagas-de-emprego" element={<VagasDeEmprego />} />
+        <Route path="/internacional" element={<Internacional />} />
         <Route path="/sitemap" element={<Sitemap />} />
         {/* Loja Online Routes */}
         <Route path="/auth" element={<Auth />} />

@@ -38,7 +38,8 @@ const staticPages = [
     { url: '/pagina-de-contato-lg-tecserv-mocambique', priority: '0.7', changefreq: 'monthly' },
     { url: '/termos-e-condicoes-lg-tecserv', priority: '0.3', changefreq: 'yearly' },
     { url: '/sitemap', priority: '0.4', changefreq: 'monthly' },
-    { url: '/loja', priority: '0.9', changefreq: 'daily', img: '/lovable-uploads/cf635400-84f4-488e-9657-e75e01a40cb9.webp', title: 'Loja Online - LG TecServ Moçambique' }
+    { url: '/loja', priority: '0.9', changefreq: 'daily', img: '/lovable-uploads/cf635400-84f4-488e-9657-e75e01a40cb9.webp', title: 'Loja Online - LG TecServ Moçambique' },
+    { url: '/internacional', priority: '0.9', changefreq: 'weekly', title: 'Criação de Websites, Sistemas e Marketing Digital em Portugal - LG TecServ' }
 ];
 
 const targetCities = [

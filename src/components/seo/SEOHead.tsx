@@ -32,7 +32,10 @@ const SEOHead: React.FC<SEOHeadProps> = ({ children, ...seoConfig }) => {
         <meta property="og:url" content={seoConfig.url || fullUrl} />
         <meta property="og:image" content={image} />
         <meta property="og:site_name" content="LG TecServ" />
-        <meta property="og:locale" content="pt_MZ" />
+        <meta property="og:locale" content={seoConfig.locale || "pt_MZ"} />
+        
+        {/* Geotargeting Meta Tags */}
+        {seoConfig.targetCountry && <meta name="geo.region" content={seoConfig.targetCountry} />}
         
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
@@ -41,10 +44,11 @@ const SEOHead: React.FC<SEOHeadProps> = ({ children, ...seoConfig }) => {
         <meta name="twitter:image" content={image} />
         <meta name="twitter:site" content="@lgtecserv" />
 
-        {/* Canonical link */}
+        {/* Canonical link & Hreflang */}
         {!shouldNoindex && <link rel="canonical" href={seoConfig.url || fullUrl} />}
-        {!shouldNoindex && <link rel="alternate" hrefLang="pt-MZ" href={seoConfig.url || fullUrl} />}
-        {!shouldNoindex && <link rel="alternate" hrefLang="x-default" href={seoConfig.url || fullUrl} />}
+        {!shouldNoindex && <link rel="alternate" hrefLang="pt-PT" href={seoConfig.url || fullUrl} />}
+        {!shouldNoindex && <link rel="alternate" hrefLang="pt-MZ" href={baseUrl} />}
+        {!shouldNoindex && <link rel="alternate" hrefLang="x-default" href={baseUrl} />}
 
         {/* Structured Data */}
         {finalSchemas.map((schema, index) => (
