@@ -4,7 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import BusinessBanner from "@/components/ui/business-banner";
-import { MapPin, Phone, Mail, Clock, MessageCircle, Navigation, Users, Award } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, MessageCircle, Navigation, Users, Award, Linkedin } from "lucide-react";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/seo/SEOHead";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -44,6 +44,14 @@ const Contact = () => {
       details: ["Seg - Sex: 08:00 - 18:00", "Sábado: 08:00 - 13:00"],
       action: "#",
       color: "text-orange-500"
+    },
+    {
+      icon: <Linkedin className="w-8 h-8" />,
+      title: "LinkedIn B2B",
+      subtitle: "Rede Profissional",
+      details: ["LG TecServ Company Page"],
+      action: "https://www.linkedin.com/company/lgtecserv/",
+      color: "text-blue-600"
     }
   ];
 

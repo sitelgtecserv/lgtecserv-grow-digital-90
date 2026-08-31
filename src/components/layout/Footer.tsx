@@ -64,15 +64,31 @@ const Footer = () => {
                 <Instagram className="w-5 h-5" />
               </a>
               <a 
-                href="https://www.linkedin.com/in/lg-tecserv-112b20349/" 
+                href="https://www.linkedin.com/company/lgtecserv/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 aria-label="Página do LinkedIn da LG TecServ"
-                className="p-3 rounded-lg bg-white/10 text-white hover:bg-white hover:text-black hover:scale-110 transition-all duration-300 min-w-[44px] min-h-[44px] inline-flex items-center justify-center"
+                className="p-3 rounded-lg bg-[#0A66C2] text-white hover:bg-white hover:text-[#0A66C2] hover:scale-110 transition-all duration-300 min-w-[44px] min-h-[44px] inline-flex items-center justify-center shadow-md"
               >
-                <Linkedin className="w-5 h-5" />
+                <Linkedin className="w-5 h-5 fill-current" />
               </a>
             </div>
+
+            {/* LinkedIn B2B Featured Badge */}
+            <a 
+              href="https://www.linkedin.com/company/lgtecserv/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center space-x-3 p-3.5 rounded-xl bg-gradient-to-r from-[#0077B5]/20 to-[#0A66C2]/10 border border-[#0A66C2]/40 text-white hover:border-[#0A66C2] hover:bg-[#0A66C2]/20 transition-all duration-300 group mt-4"
+            >
+              <div className="p-2 rounded-lg bg-[#0A66C2] text-white group-hover:scale-110 transition-transform">
+                <Linkedin className="w-5 h-5 fill-current" />
+              </div>
+              <div>
+                <div className="text-xs font-semibold uppercase tracking-wider text-blue-300">Rede Profissional B2B</div>
+                <div className="text-sm font-bold text-white group-hover:text-blue-200 transition-colors">Siga a LG TecServ no LinkedIn 💼</div>
+              </div>
+            </a>
           </div>
 
           {/* Quick Links */}

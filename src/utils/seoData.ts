@@ -19,6 +19,7 @@ export const organizationData = {
   "sameAs": [
     "https://www.facebook.com/lgtecserv",
     "https://www.instagram.com/lgtecserv",
+    "https://www.linkedin.com/company/lgtecserv/",
     "https://wa.me/258869100005"
   ],
   "foundingDate": "2019",
@@ -47,6 +48,12 @@ export const localBusinessData = {
   "telephone": "+258869100005",
   "email": "contato@lgtecserv.com",
   "priceRange": "$$",
+  "sameAs": [
+    "https://www.facebook.com/lgtecserv",
+    "https://www.instagram.com/lgtecserv",
+    "https://www.linkedin.com/company/lgtecserv/",
+    "https://wa.me/258869100005"
+  ],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Maputo",
@@ -122,6 +129,12 @@ export const portugalProfessionalServiceData = {
     "@type": "Country",
     "name": "Portugal"
   },
+  "sameAs": [
+    "https://www.facebook.com/lgtecserv",
+    "https://www.instagram.com/lgtecserv",
+    "https://www.linkedin.com/company/lgtecserv/",
+    "https://wa.me/258869100005"
+  ],
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",

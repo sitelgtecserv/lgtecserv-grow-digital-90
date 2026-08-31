@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Phone, Mail, ChevronDown } from "lucide-react";
+import { Menu, X, Phone, Mail, ChevronDown, Linkedin } from "lucide-react";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -53,7 +53,7 @@ const Header = () => {
   return <header className="bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 w-full shadow-sm">
       {/* Top contact bar */}
       <div className="bg-primary text-primary-foreground py-2 px-4">
-        <div className="container mx-auto flex justify-center md:justify-start items-center text-xs md:text-sm">
+        <div className="container mx-auto flex justify-between items-center text-xs md:text-sm">
           <div className="flex items-center space-x-4 md:space-x-6">
             <a href="tel:+258869100005" className="flex items-center hover:opacity-80 transition-opacity">
               <Phone className="h-3 w-3 md:h-4 md:w-4 mr-1.5 md:mr-2" />
@@ -64,6 +64,16 @@ const Header = () => {
               <span>contato@lgtecserv.com</span>
             </a>
           </div>
+          <a 
+            href="https://www.linkedin.com/company/lgtecserv/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="LinkedIn da LG TecServ"
+            className="hidden sm:flex items-center space-x-1.5 bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded text-xs font-semibold transition-all hover:scale-105"
+          >
+            <Linkedin className="h-3.5 w-3.5 fill-current text-blue-200" />
+            <span>LinkedIn B2B</span>
+          </a>
         </div>
       </div>
       {/* Main navigation */}
@@ -131,7 +141,17 @@ const Header = () => {
             </NavigationMenuList>
           </NavigationMenu>
 
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden md:flex items-center space-x-3">
+            <a 
+              href="https://www.linkedin.com/company/lgtecserv/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2 rounded-lg bg-[#0A66C2]/10 text-[#0A66C2] hover:bg-[#0A66C2] hover:text-white transition-all duration-300 hover:scale-105 inline-flex items-center justify-center border border-[#0A66C2]/30"
+              title="LinkedIn LG TecServ"
+              aria-label="LinkedIn da LG TecServ"
+            >
+              <Linkedin className="w-5 h-5 fill-current" />
+            </a>
             <Button asChild variant="outline">
               <Link to="/pagina-de-contato-lg-tecserv-mocambique">Orçamento Grátis</Link>
             </Button>
@@ -188,6 +208,16 @@ const Header = () => {
                 )}
               </div>
               <div className="flex flex-col space-y-2 pt-4 border-t">
+                <a
+                  href="https://www.linkedin.com/company/lgtecserv/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center space-x-2 py-3 px-4 rounded-lg bg-[#0A66C2] text-white font-semibold text-sm shadow-md"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  <Linkedin className="w-5 h-5 fill-current" />
+                  <span>Siga a LG TecServ no LinkedIn</span>
+                </a>
                 <Button asChild variant="outline" size="default">
                   <Link to="/pagina-de-contato-lg-tecserv-mocambique" onClick={() => setIsMenuOpen(false)}>
                     Orçamento Grátis
