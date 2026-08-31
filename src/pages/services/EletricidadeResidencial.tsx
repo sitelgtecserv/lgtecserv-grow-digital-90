@@ -132,9 +132,9 @@ const EletricidadeResidencial = () => {
   return (
     <>
       <SEOHead
-        title="Eletricidade Residencial e Instalações Domésticas | Eletricista Moçambique - LG TecServ"
-        description="Serviços de eletricidade residencial em Moçambique. Instalações domésticas, manutenção elétrica, reparos e adequações com eletricistas qualificados e certificados."
-        keywords="eletricidade residencial Moçambique, eletricista doméstico, instalações casa, manutenção elétrica, reparos elétricos, adequação elétrica, LG TecServ"
+        title="Eletricista Residencial em Maputo | Instalações Elétricas ⚡ LG TecServ (+258 869 100 005)"
+        description="Eletricista residencial profissional em Maputo e Moçambique. Instalações domésticas, manutenção de quadros elétricos e iluminação com garantia. Ligue ou envie WhatsApp: +258 869 100 005!"
+        keywords="eletricista residencial Moçambique, eletricista em Maputo, eletricista perto de mim, instalações casa, manutenção elétrica, reparos elétricos, casa do eletricista, LG TecServ"
         image="https://www.lgtecserv.com/assets/electrical-residential.jpg"
         url="https://www.lgtecserv.com/servicos/eletricidade-residencial-instalacoes-domesticas-mocambique"
         type="service"

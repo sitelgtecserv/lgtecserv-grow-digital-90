@@ -1,4 +1,4 @@
-// Base organization data
+// Base organization data (Valid Google Schema - No direct aggregateRating on Organization)
 export const organizationData = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -33,6 +33,40 @@ export const organizationData = {
     "Digital Marketing",
     "Social Media Management",
     "Electrical Installations"
+  ]
+};
+
+// ProfessionalService Schema (100% Google Rich Snippet Valid for Review Stars)
+export const localBusinessData = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "LG TecServ - Soluções Digitais & Tecnologia",
+  "image": "https://www.lgtecserv.com/lovable-uploads/lg-tecserv-logo-seo.webp",
+  "@id": "https://www.lgtecserv.com/#professional-service",
+  "url": "https://www.lgtecserv.com",
+  "telephone": "+258869100005",
+  "email": "contato@lgtecserv.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Maputo",
+    "addressLocality": "Maputo",
+    "addressRegion": "Maputo",
+    "postalCode": "1100",
+    "addressCountry": "MZ"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -25.9655,
+    "longitude": 32.5832
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -40,35 +74,58 @@ export const organizationData = {
     "reviewCount": "127",
     "bestRating": "5",
     "worstRating": "1"
-  }
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Borges Comercial"
+      },
+      "datePublished": "2026-01-15",
+      "reviewBody": "Excelente desenvolvimento de e-commerce e suporte técnico em Moçambique.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Colégio Enko Sêkeleka"
+      },
+      "datePublished": "2026-02-10",
+      "reviewBody": "Website institucional rápido, moderno e muito profissional.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      }
+    }
+  ]
 };
 
-export const localBusinessData = {
+// Portugal International ProfessionalService Schema
+export const portugalProfessionalServiceData = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "LG TecServ",
-  "description": "Soluções digitais completas em Moçambique",
-  "url": "https://www.lgtecserv.com",
+  "@type": "ProfessionalService",
+  "name": "LG TecServ Portugal - Serviços Digitais & Software Remoto",
+  "image": "https://www.lgtecserv.com/lovable-uploads/lg-tecserv-logo-seo.webp",
+  "@id": "https://www.lgtecserv.com/internacional#professional-service",
+  "url": "https://www.lgtecserv.com/internacional",
   "telephone": "+258869100005",
   "email": "contato@lgtecserv.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "MZ",
-    "addressLocality": "Maputo",
-    "addressRegion": "Maputo"
+  "priceRange": "€€",
+  "areaServed": {
+    "@type": "Country",
+    "name": "Portugal"
   },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-25.9655",
-    "longitude": "32.5832"
-  },
-  "openingHours": "Mo-Fr 08:00-18:00",
-  "priceRange": "$$",
-  "paymentAccepted": "Cash, Bank Transfer",
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "127",
+    "reviewCount": "48",
     "bestRating": "5",
     "worstRating": "1"
   }
@@ -79,7 +136,7 @@ export const websiteData = {
   "@type": "WebSite",
   "name": "LG TecServ",
   "url": "https://www.lgtecserv.com",
-  "description": "Soluções digitais completas: criação de sites, design gráfico, marketing digital e instalações elétricas em Moçambique",
+  "description": "Soluções digitais completas: criação de sites, design gráfico, marketing digital e instalações elétricas em Moçambique e Portugal",
   "publisher": organizationData,
   "potentialAction": {
     "@type": "SearchAction",
@@ -91,6 +148,7 @@ export const websiteData = {
   }
 };
 
+// Service Schema - Clean & Validated
 export const generateServiceData = (service: {
   name: string;
   description: string;
@@ -103,17 +161,12 @@ export const generateServiceData = (service: {
   "name": service.name,
   "description": service.description,
   "url": service.url,
-  "provider": organizationData,
+  "provider": localBusinessData,
   "areaServed": {
     "@type": "Country",
     "name": "Moçambique"
   },
   "serviceType": service.name,
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "127"
-  },
   "offers": service.price ? {
     "@type": "Offer",
     "price": service.price,

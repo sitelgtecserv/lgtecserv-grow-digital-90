@@ -107,9 +107,9 @@ const TrafegoPago = () => {
   return (
     <>
       <SEOHead
-        title="Gestão de Tráfego Pago Google Ads Facebook Ads | Marketing Digital Moçambique - LG TecServ"
-        description="Gestão profissional de tráfego pago em Moçambique. Campanhas no Google Ads e Facebook Ads com ROI garantido. Aumente suas vendas online com a LG TecServ!"
-        keywords="tráfego pago Moçambique, Google Ads, Facebook Ads, marketing digital, campanhas pagas, ROI, vendas online, LG TecServ"
+        title="Tráfego Pago & Anúncios Online | Google Ads & Meta Ads 🚀 LG TecServ (+258 869 100 005)"
+        description="Multiplique as vendas da sua empresa com publicidade no Google, Instagram e Facebook em Moçambique. Gestão profissional de tráfego pago. Contacto WhatsApp: +258 869 100 005!"
+        keywords="publicidade google facebook moçambique, google ads moçambique, trafego pago em moçambique, empresas de trafego pago, campanhas google mz, tráfego pago Moçambique, Facebook Ads, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/consultoria-marketing-banner.webp"
         url="https://www.lgtecserv.com/servicos/gestao-trafego-pago-marketing-digital-mocambique"
         type="service"

@@ -90,9 +90,9 @@ const CriacaoSites = () => {
   return (
     <>
       <SEOHead
-        title="Criação de Sites Profissionais em Moçambique | Desenvolvimento Web - LG TecServ"
-        description="Criação de sites profissionais e responsivos em Moçambique. Desenvolvimento web com SEO otimizado, design moderno e preços acessíveis. Orçamento gratuito!"
-        keywords="criação sites Moçambique, desenvolvimento web, sites responsivos, SEO, design web, programação sites, LG TecServ, Maputo"
+        title="Criação de Websites Profissionais | Web Design & Lojas Online 💻 LG TecServ (+258 869 100 005)"
+        description="Desenvolvimento de websites profissionais, lojas online e plataformas institucionais em Moçambique e Portugal. Sites rápidos, otimizados no Google e responsivos. Fale connosco: +258 869 100 005!"
+        keywords="criação de website moçambique, criação de sites em maputo, web design em moçambique, criar site em moçambique, criação sites Moçambique, desenvolvimento web, sites responsivos, SEO, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/criacao-sites-banner.webp"
         url="https://www.lgtecserv.com/servicos/criacao-desenvolvimento-sites-profissionais-mocambique"
         type="service"

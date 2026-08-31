@@ -135,9 +135,9 @@ const ConsultoriaMarketing = () => {
   return (
     <>
       <SEOHead
-        title="Consultoria de Marketing Digital Estratégico | Consultores Especializados - LG TecServ"
-        description="Consultoria de marketing digital especializada em Moçambique. Estratégias personalizadas, análise de mercado e planos de crescimento para seu negócio. Consultores experientes!"
-        keywords="consultoria marketing digital Moçambique, estratégia marketing, consultores especializados, análise mercado, plano marketing, crescimento negócios, LG TecServ"
+        title="Consultoria de Marketing Digital em Maputo & Moçambique 📊 LG TecServ (+258 869 100 005)"
+        description="Consultoria de marketing digital estratégica em Moçambique. Diagnóstico de mercado, atração de clientes e otimização de vendas. Agende reunião no WhatsApp: +258 869 100 005!"
+        keywords="consultoria marketing digital maputo, empresas de consultoria de marketing, marketing digital moçambique, consultoria redes sociais, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/consultoria-marketing-banner.webp"
         url="https://www.lgtecserv.com/servicos/consultoria-marketing-digital-estrategico-mocambique"
         type="service"

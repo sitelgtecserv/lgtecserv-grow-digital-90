@@ -143,9 +143,9 @@ const EletricidadeIndustrial = () => {
   return (
     <>
       <SEOHead
-        title="Eletricidade Industrial e Instalações Empresariais | Automação Moçambique - LG TecServ"
-        description="Serviços de eletricidade industrial em Moçambique. Instalações empresariais, automação, manutenção preventiva e projetos elétricos para indústrias com certificação técnica."
-        keywords="eletricidade industrial Moçambique, automação industrial, instalações empresariais, manutenção industrial, projetos elétricos, indústria, LG TecServ"
+        title="Instalações Elétricas Industriais & Automação | Engenharia ⚡ LG TecServ (+258 869 100 005)"
+        description="Engenharia e eletricidade industrial em Moçambique. Instalações elétricas empresariais, quadros de média/baixa tensão, automação e manutenção. Orçamento técnico: +258 869 100 005!"
+        keywords="electricidade industrial em moçambique, empresas de electricidade em moçambique, eletrica industrial, empresas de engenharia eletrica, automação industrial, LG TecServ"
         image="https://www.lgtecserv.com/assets/electrical-industrial.jpg"
         url="https://www.lgtecserv.com/servicos/eletricidade-industrial-instalacoes-empresariais-mocambique"
         type="service"

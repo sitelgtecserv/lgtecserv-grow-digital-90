@@ -43,12 +43,12 @@ const SegurancaEletronica = () => {
   return (
     <>
       <SEOHead
-        title="Segurança Eletrónica e CCTV em Moçambique | LG TecServ"
-        description="Especialistas em sistemas de segurança eletrónica: CCTV, videovigilância, controlo de acessos, alarmes e cercas elétricas em Moçambique. Proteja o seu património."
-        keywords="segurança eletrónica, cctv moçambique, videovigilância maputo, instalação alarmes, controlo de acessos, cerca elétrica"
+        title="Sistemas de Segurança Eletrónica & CCTV em Maputo 🛡️ LG TecServ (+258 869 100 005)"
+        description="Instalação de câmeras CCTV, videovigilância 24h, cercas elétricas e alarmes em Maputo e Moçambique. Proteja sua casa e empresa. Peça cotação no WhatsApp: +258 869 100 005!"
+        keywords="seguranca electronica em moz, cctv moçambique, videovigilância maputo, instalação alarmes, controlo de acessos, cerca elétrica, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/Baner principal seguranca eletronica.webp"
         url="https://www.lgtecserv.com/servicos/seguranca-eletronica-mocambique"
-        type="website"
+        type="service"
       />
       <div className="min-h-screen flex flex-col">
         <Header />

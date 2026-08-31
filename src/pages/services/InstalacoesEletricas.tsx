@@ -116,9 +116,9 @@ const InstalacoesEletricas = () => {
   return (
     <>
       <SEOHead
-        title="Instalações Elétricas Profissionais Residenciais e Industriais | Moçambique - LG TecServ"
-        description="Instalações elétricas profissionais em Moçambique. Serviços residenciais e industriais com segurança garantida, certificação técnica e manutenção especializada."
-        keywords="instalações elétricas Moçambique, eletricista profissional, instalações residenciais, instalações industriais, manutenção elétrica, certificação, LG TecServ"
+        title="Empresa de Instalações Elétricas em Maputo & Moçambique ⚡ LG TecServ (+258 869 100 005)"
+        description="Instalações elétricas profissionais residenciais, comerciais e industriais em Maputo e todo Moçambique. Projetos elétricos, quadros e certificação. Peça orçamento: +258 869 100 005!"
+        keywords="eletricidade instaladora, electricidade instaladora, electricista instalador, empresa de instalação eletrica, técnico de instalação eletrica, instalações elétricas Moçambique, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/instalacoes-eletricas-banner.webp"
         url="https://www.lgtecserv.com/servicos/instalacoes-eletricas-profissionais-mocambique"
         type="service"

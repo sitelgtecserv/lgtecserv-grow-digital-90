@@ -44,7 +44,7 @@ import {
   Info,
   Sliders
 } from "lucide-react";
-import { organizationData, faqData } from "@/utils/seoData";
+import { organizationData, portugalProfessionalServiceData, faqData } from "@/utils/seoData";
 
 const Internacional = () => {
   const [formState, setFormState] = useState({
@@ -334,7 +334,7 @@ const Internacional = () => {
         type="website"
         locale="pt_PT"
         targetCountry="PT"
-        structuredData={[organizationData, pageServiceSchema, faqStructuredData]}
+        structuredData={[organizationData, portugalProfessionalServiceData, pageServiceSchema, faqStructuredData]}
       />
 
       <div className="min-h-screen bg-background text-foreground">

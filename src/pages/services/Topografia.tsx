@@ -85,9 +85,9 @@ const Topografia = () => {
   return (
     <>
       <SEOHead
-        title="Serviços Topográficos Profissionais em Maputo | Topografia - LG TecServ"
-        description="Serviços topográficos profissionais em Maputo e Moçambique. Levantamentos topográficos, demarcação de terrenos e projetos técnicos com precisão e qualidade."
-        keywords="topografia Maputo, levantamentos topográficos, demarcação terrenos, serviços topográficos Moçambique, LG TecServ"
+        title="Empresa de Topografia em Maputo & Moçambique | Levantamentos 📐 LG TecServ (+258 869 100 005)"
+        description="Engenharia e serviços topográficos profissionais em Maputo e todo Moçambique. Demarcação de terrenos, loteamentos e curva de nível com precisão. Contacte-nos: +258 869 100 005!"
+        keywords="topografo Moçambique, empresa de topografia, topografia Maputo, levantamentos topográficos, demarcação terrenos, serviços topográficos Moçambique, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/topografia-banner.webp"
         url="https://www.lgtecserv.com/servicos/servicos-topograficos-profissionais-maputo-mocambique"
         type="service"

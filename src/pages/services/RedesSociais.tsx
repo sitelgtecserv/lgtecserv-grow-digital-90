@@ -116,9 +116,9 @@ const RedesSociais = () => {
   return (
     <>
       <SEOHead
-        title="Gestão de Redes Sociais Profissional | Facebook Instagram WhatsApp - LG TecServ"
-        description="Gestão profissional de redes sociais em Moçambique. Criação de conteúdo, crescimento orgânico no Facebook, Instagram e WhatsApp Business. Aumente seu engajamento!"
-        keywords="gestão redes sociais Moçambique, Facebook, Instagram, WhatsApp Business, conteúdo social, engajamento, crescimento orgânico, LG TecServ"
+        title="Gestão de Redes Sociais em Moçambique | Instagram & Facebook 📲 LG TecServ (+258 869 100 005)"
+        description="Gestão profissional de redes sociais para empresas em Moçambique. Criação de conteúdos, posts atraentes e captação de clientes. Orçamento em 24h no WhatsApp: +258 869 100 005!"
+        keywords="gestão redes sociais moçambique, gestão de redes sociais moçambique, gestão redes sociais mz, Facebook, Instagram, WhatsApp Business, consultoria redes sociais, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/consultoria-marketing-banner.webp"
         url="https://www.lgtecserv.com/servicos/gestao-redes-sociais-marketing-digital-mocambique"
         type="service"
