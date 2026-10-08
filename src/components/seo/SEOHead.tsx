@@ -47,8 +47,8 @@ const SEOHead: React.FC<SEOHeadProps> = ({ children, ...seoConfig }) => {
         {/* Canonical link & Hreflang */}
         {!shouldNoindex && <link rel="canonical" href={seoConfig.url || fullUrl} />}
         {!shouldNoindex && <link rel="alternate" hrefLang="pt-PT" href={seoConfig.url || fullUrl} />}
-        {!shouldNoindex && <link rel="alternate" hrefLang="pt-MZ" href={baseUrl} />}
-        {!shouldNoindex && <link rel="alternate" hrefLang="x-default" href={baseUrl} />}
+        {!shouldNoindex && <link rel="alternate" hrefLang="pt-MZ" href={seoConfig.url || fullUrl} />}
+        {!shouldNoindex && <link rel="alternate" hrefLang="x-default" href={seoConfig.url || fullUrl} />}
 
         {/* Structured Data */}
         {finalSchemas.map((schema, index) => (

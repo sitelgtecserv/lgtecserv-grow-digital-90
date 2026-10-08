@@ -223,6 +223,51 @@ const Sitemap = () => {
                 </div>
               </div>
 
+              <Separator className="my-12" />
+
+              {/* Locais Atendidos (SEO Local) */}
+              <div className="mb-12">
+                <h2 className="text-2xl font-bold mb-6 gradient-text">
+                  Locais Atendidos
+                </h2>
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {[
+                    { slug: 'criacao-de-sites', title: 'Criação de Sites' },
+                    { slug: 'design-grafico', title: 'Design Gráfico' },
+                    { slug: 'trafego-pago', title: 'Tráfego Pago' },
+                    { slug: 'gestao-de-redes-sociais', title: 'Gestão de Redes Sociais' },
+                    { slug: 'consultoria-de-marketing', title: 'Consultoria de Marketing' },
+                    { slug: 'instalacoes-eletricas', title: 'Instalações Elétricas' },
+                    { slug: 'topografia', title: 'Topografia' },
+                    { slug: 'ensaios-fotograficos', title: 'Ensaios Fotográficos' },
+                    { slug: 'construcao-civil', title: 'Construção Civil' },
+                    { slug: 'seguranca-eletronica', title: 'Segurança Eletrónica' }
+                  ].map((service) => (
+                    <Card key={service.slug} className="group hover:shadow-primary transition-all duration-300">
+                      <CardHeader className="pb-4">
+                        <CardTitle className="text-lg group-hover:text-primary transition-colors">
+                          {service.title}
+                        </CardTitle>
+                      </CardHeader>
+                      <CardContent>
+                        <ul className="space-y-2">
+                          {['maputo', 'matola', 'beira', 'nampula', 'quelimane', 'tete'].map((city) => (
+                            <li key={city}>
+                              <Link
+                                to={`/servicos/${service.slug}/local/${city}`}
+                                className="inline-flex items-center text-muted-foreground hover:text-primary font-medium text-sm group-hover:underline transition-colors capitalize"
+                              >
+                                {city}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </CardContent>
+                    </Card>
+                  ))}
+                </div>
+              </div>
+
               {/* Informações Adicionais */}
               <div className="mt-16 text-center">
                 <Card className="max-w-2xl mx-auto">
