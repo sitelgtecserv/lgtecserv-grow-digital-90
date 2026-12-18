@@ -23,6 +23,7 @@ export default {
 		extend: {
 			fontFamily: {
 				sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+				display: ['Sora', 'Space Grotesk', 'Inter', 'system-ui', 'sans-serif'],
 				price: ['Space Grotesk', 'Inter', 'system-ui', 'sans-serif'],
 			},
 			colors: {
