@@ -21,7 +21,13 @@ const staticPages = [
     { url: '/vagas-de-emprego', title: 'Vagas de Emprego - LG TecServ Moçambique', img: '/lovable-uploads/banner-vagas.webp', desc: 'Junte-se à equipa da LG TecServ Moçambique. Veja as nossas vagas abertas e envie o seu currículo!' },
     { url: '/loja', title: 'Loja Online - LG TecServ Moçambique', img: '/lovable-uploads/cf635400-84f4-488e-9657-e75e01a40cb9.webp', desc: 'Compre produtos e equipamentos de alta tecnologia na Loja Online da LG TecServ.' },
     { url: '/sobre-nos-lg-tecserv-mocambique', title: 'Sobre Nós - LG TecServ', desc: 'Conheça a história e os valores da LG TecServ Moçambique.' },
-    { url: '/servicos/criacao-desenvolvimento-sites-profissionais-mocambique', title: 'Criação de Sites Profissionais Moçambique', img: '/lovable-uploads/criacao-sites-banner.webp', desc: 'Desenvolvemos sites rápidos, modernos e otimizados para vendas e conversões.' },
+    {
+        url: '/servicos/criacao-desenvolvimento-sites-profissionais-mocambique',
+        title: 'Criação de Sites Profissionais e Sistemas Empresariais em Moçambique | LG TecServ Maputo',
+        img: '/lovable-uploads/criacao-sites-banner.webp',
+        desc: 'Empresa especialista em criação de websites corporativos, lojas virtuais, portais institucionais e sistemas de gestão e facturação à medida em Maputo e todo Moçambique. Solicite proposta comercial!',
+        keywords: 'criação de sites em moçambique, criação de websites maputo, empresa de desenvolvimento web moçambique, sistemas empresariais maputo, sistema de facturação moçambique, desenvolvimento de software à medida moçambique, loja virtual moçambique, portal institucional, modernização de website, LG TecServ'
+    },
     { url: '/servicos/design-grafico-profissional-mocambique', title: 'Design Gráfico Profissional Moçambique', img: '/lovable-uploads/design-grafico-banner.webp', desc: 'Logótipos, banners e identidade visual profissional para a sua marca.' },
     { url: '/servicos/gestao-trafego-pago-marketing-digital-mocambique', title: 'Gestão Tráfego Pago Marketing Digital', img: '/lovable-uploads/consultoria-marketing-banner.webp', desc: 'Aumente as suas vendas com anúncios no Google, Facebook e Instagram.' },
     { url: '/servicos/seguranca-eletronica-mocambique', title: 'Segurança Eletrónica Moçambique', img: '/lovable-uploads/Baner principal seguranca eletronica.webp', desc: 'Instalação e manutenção de Câmaras de Segurança, Cercas Elétricas e Controle de Acessos.' },
@@ -47,7 +53,7 @@ function stripEmojis(text) {
     return text.replace(/[\u{1F600}-\u{1F9FF}]|[\u{2600}-\u{26FF}]|[\u{2700}-\u{27BF}]|[\u{1F300}-\u{1F5FF}]|[\u{1F680}-\u{1F6FF}]|[\u{1F1E0}-\u{1F1FF}]|[\u{FE00}-\u{FE0F}]|[\u{1F900}-\u{1F9FF}]|[\u200D]|[\u{20E3}]|[\u{E0020}-\u{E007F}]|[\u2728\u{1F525}\u{1F4E6}\u{1F4F1}\u26A1\uFE0F\u00AE\u2122]/gu, '').replace(/\s+/g, ' ').trim();
 }
 
-function injectSEO(baseHtml, { title, description, image, url }) {
+function injectSEO(baseHtml, { title, description, image, url, keywords }) {
     let html = baseHtml;
     
     const safeTitle = escapeHtml(title);
@@ -60,6 +66,19 @@ function injectSEO(baseHtml, { title, description, image, url }) {
     
     // Replace description
     html = html.replace(/<meta name="description" content="[^"]*"\s*\/>/s, `<meta name="description" content="${safeDesc}" />`);
+
+    // Replace keywords if provided
+    if (keywords) {
+        const safeKeywords = escapeHtml(keywords);
+        html = html.replace(/<meta name="keywords" content="[^"]*"\s*\/>/s, `<meta name="keywords" content="${safeKeywords}" />`);
+    }
+
+    // Ensure canonical link in static prerendered HTML
+    if (/<link rel="canonical"/.test(html)) {
+        html = html.replace(/<link rel="canonical" href="[^"]*"\s*\/?>/s, `<link rel="canonical" href="${safeUrl}" />`);
+    } else {
+        html = html.replace(/<\/head>/i, `    <link rel="canonical" href="${safeUrl}" />\n  </head>`);
+    }
     
     // Replace OG tags
     html = html.replace(/<meta property="og:title" content="[^"]*"\s*\/>/s, `<meta property="og:title" content="${safeTitle}" />`);
@@ -95,7 +114,8 @@ async function runPrerender() {
             title: page.title,
             description: page.desc,
             image: page.img,
-            url: fullUrl
+            url: fullUrl,
+            keywords: page.keywords
         });
         
         // Criar diretório e escrever o index.html clone

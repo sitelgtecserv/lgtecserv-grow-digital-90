@@ -26,7 +26,7 @@ const staticPages = [
     { url: '/', priority: '1.0', changefreq: 'weekly' },
     { url: '/sobre-nos-lg-tecserv-mocambique', priority: '0.8', changefreq: 'monthly' },
     { url: '/servicos-lg-tecserv-mocambique', priority: '0.9', changefreq: 'weekly' },
-    { url: '/servicos/criacao-desenvolvimento-sites-profissionais-mocambique', priority: '0.8', changefreq: 'monthly', img: '/lovable-uploads/criacao-sites-banner.webp', title: 'Criação de Sites Profissionais Moçambique' },
+    { url: '/servicos/criacao-desenvolvimento-sites-profissionais-mocambique', priority: '0.95', changefreq: 'weekly', img: '/lovable-uploads/criacao-sites-banner.webp', title: 'Criação de Sites Profissionais e Sistemas Empresariais em Moçambique - LG TecServ' },
     { url: '/servicos/design-grafico-profissional-mocambique', priority: '0.8', changefreq: 'monthly', img: '/lovable-uploads/design-grafico-banner.webp', title: 'Design Gráfico Profissional Moçambique' },
     { url: '/servicos/gestao-trafego-pago-marketing-digital-mocambique', priority: '0.8', changefreq: 'monthly', img: '/lovable-uploads/consultoria-marketing-banner.webp', title: 'Gestão Tráfego Pago Marketing Digital Moçambique' },
     { url: '/servicos/gestao-redes-sociais-marketing-digital-mocambique', priority: '0.8', changefreq: 'monthly', img: '/lovable-uploads/consultoria-marketing-banner.webp', title: 'Gestão Redes Sociais Marketing Digital Moçambique' },

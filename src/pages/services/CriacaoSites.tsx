@@ -1,13 +1,27 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ScrollReveal from "@/components/ui/scroll-reveal";
 import SEOHead from "@/components/seo/SEOHead";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import WebPortfolioSection from "@/components/services/WebPortfolioSection";
+import WebPortfolioSection, { portfolioProjects } from "@/components/services/WebPortfolioSection";
 import ProposalQualificationForm from "@/components/services/ProposalQualificationForm";
-import { generateServiceData, organizationData } from "@/utils/seoData";
+import {
+  faqData,
+  generateBreadcrumbData,
+  generatePortfolioItemListData,
+  generateServiceData,
+  localBusinessData,
+  organizationData,
+} from "@/utils/seoData";
 import webSystemsHeroBg from "@/assets/web-systems-hero-bg.jpg";
 import {
   ArrowRight,
@@ -20,9 +34,11 @@ import {
   FileSpreadsheet,
   Globe,
   Headphones,
+  HelpCircle,
   Landmark,
   Layers,
   LayoutGrid,
+  MapPin,
   RefreshCw,
   ShieldCheck,
   ShoppingCart,
@@ -189,24 +205,114 @@ const CriacaoSites = () => {
     },
   ];
 
+  const b2bFaqs = [
+    {
+      question:
+        "Quanto custa criar um website profissional ou sistema empresarial em Moçambique?",
+      answer:
+        "O investimento varia conforme a complexidade do projecto — desde websites institucionais e corporativos (a partir de 15.000 MT) até lojas virtuais, portais institucionais e sistemas personalizados de gestão ou facturação. Ao preencher o formulário de solicitação nesta página, a nossa equipa analisa as necessidades da sua empresa e envia uma proposta comercial detalhada e transparente.",
+    },
+    {
+      question:
+        "Qual é o prazo de entrega de um website corporativo, loja virtual ou sistema personalizado?",
+      answer:
+        "Websites institucionais e corporativos são normalmente entregues entre 7 e 21 dias úteis após a aprovação do escopo e entrega dos conteúdos. Lojas virtuais, portais multi-idioma e sistemas empresariais sob medida seguem um cronograma por fases, com entregas parciais validadas junto da sua equipa.",
+    },
+    {
+      question:
+        "A LG TecServ desenvolve sistemas de facturação e sistemas de gestão à medida?",
+      answer:
+        "Sim. Desenvolvemos sistemas de gestão empresarial, plataformas de facturação online preparadas para o mercado moçambicano (como o FatureAqui), portais de clientes, automatização de processos internos e software web personalizado de acordo com os fluxos operacionais da sua organização.",
+    },
+    {
+      question:
+        "O website inclui domínio, hospedagem, e-mail corporativo, certificado SSL e SEO para aparecer no Google?",
+      answer:
+        "Sim. Os nossos projectos podem incluir registo de domínio (.co.mz, .com, .org), hospedagem de alta velocidade, contas de e-mail profissional, certificado de segurança SSL (HTTPS), design 100% responsivo para telemóveis e arquitectura SEO técnica optimizada para posicionamento no Google.",
+    },
+    {
+      question:
+        "A LG TecServ atende empresas em Maputo, Matola, Beira, Nampula e outras províncias de Moçambique?",
+      answer:
+        "Sim. Estamos baseados em Maputo e atendemos presencialmente e remotamente empresas, instituições de ensino, ONGs e organizações em todo o Moçambique (Maputo, Matola, Beira, Nampula, Tete, Quelimane, Vilankulo e demais províncias), além de clientes internacionais em Portugal e na Europa.",
+    },
+    {
+      question:
+        "É possível modernizar um website antigo ou evoluir um sistema já existente?",
+      answer:
+        "Sim. Realizamos a modernização completa de websites desactualizados (melhorando design, velocidade, segurança, conversão e SEO no Google) e também integramos novas funcionalidades, áreas reservadas ou APIs em plataformas e sistemas já em operação.",
+    },
+  ];
+
+  const coverageLocations = [
+    { name: "Maputo", path: "/servicos/criacao-de-sites/local/maputo" },
+    { name: "Matola", path: "/servicos/criacao-de-sites/local/matola" },
+    { name: "Beira", path: "/servicos/criacao-de-sites/local/beira" },
+    { name: "Nampula", path: "/servicos/criacao-de-sites/local/nampula" },
+    { name: "Tete", path: "/servicos/criacao-de-sites/local/tete" },
+    { name: "Quelimane", path: "/servicos/criacao-de-sites/local/quelimane" },
+    { name: "Portugal & Internacional", path: "/internacional" },
+  ];
+
+  const pageUrl =
+    "https://www.lgtecserv.com/servicos/criacao-desenvolvimento-sites-profissionais-mocambique";
+
   const serviceStructuredData = generateServiceData({
-    name: "Desenvolvimento de Websites Profissionais e Sistemas Empresariais",
+    name: "Criação de Websites Profissionais e Desenvolvimento de Sistemas Empresariais em Moçambique",
     description:
-      "Desenvolvimento de websites profissionais, portais institucionais, lojas virtuais e sistemas empresariais personalizados para empresas em Moçambique.",
-    url: "https://www.lgtecserv.com/servicos/criacao-desenvolvimento-sites-profissionais-mocambique",
-    price: "Sob proposta comercial",
+      "Desenvolvimento de websites institucionais, websites corporativos, lojas virtuais, portais empresariais, sistemas de gestão, sistemas de facturação e plataformas digitais personalizadas em Maputo e todo Moçambique.",
+    url: pageUrl,
+    price: 15000,
+    areaServed: [
+      { "@type": "Country", name: "Moçambique" },
+      { "@type": "City", name: "Maputo" },
+      { "@type": "City", name: "Matola" },
+      { "@type": "City", name: "Beira" },
+      { "@type": "City", name: "Nampula" },
+      { "@type": "City", name: "Tete" },
+      { "@type": "City", name: "Quelimane" },
+      { "@type": "Country", name: "Portugal" },
+    ],
+    offerCatalogItems: [...websiteServices, ...systemServices].map((item) => ({
+      name: item.title,
+      description: item.description,
+    })),
   });
+
+  const breadcrumbStructuredData = generateBreadcrumbData([
+    { name: "Início", url: "https://www.lgtecserv.com/" },
+    { name: "Serviços", url: "https://www.lgtecserv.com/servicos-lg-tecserv-mocambique" },
+    { name: "Websites e Sistemas Empresariais", url: pageUrl },
+  ]);
+
+  const portfolioStructuredData = generatePortfolioItemListData(
+    portfolioProjects.map((project) => ({
+      name: `${project.name} — ${project.category}`,
+      description: project.description,
+      url: project.url,
+    }))
+  );
+
+  const faqStructuredData = faqData(b2bFaqs);
 
   return (
     <>
       <SEOHead
-        title="Websites Profissionais e Sistemas Empresariais | LG TecServ Moçambique"
-        description="Desenvolvemos websites profissionais e sistemas personalizados para empresas que procuram fortalecer a sua presença digital, modernizar processos e melhorar a gestão dos seus negócios."
-        keywords="desenvolvimento de websites moçambique, sistemas empresariais maputo, sistemas de facturação moçambique, criação de sites empresariais, software personalizado, portais institucionais, LG TecServ"
+        title="Criação de Sites Profissionais e Sistemas Empresariais em Moçambique | LG TecServ Maputo"
+        description="Empresa especialista em criação de websites corporativos, lojas virtuais, portais institucionais e sistemas de gestão e facturação à medida em Maputo e todo Moçambique. Solicite proposta comercial!"
+        keywords="criação de sites em moçambique, criação de websites maputo, empresa de desenvolvimento web moçambique, sistemas empresariais maputo, sistema de facturação moçambique, desenvolvimento de software à medida moçambique, loja virtual moçambique, portal institucional, modernização de website, criar site empresarial moçambique, LG TecServ"
         image="https://www.lgtecserv.com/lovable-uploads/criacao-sites-banner.webp"
-        url="https://www.lgtecserv.com/servicos/criacao-desenvolvimento-sites-profissionais-mocambique"
+        url={pageUrl}
         type="service"
-        structuredData={[organizationData, serviceStructuredData]}
+        targetCountry="MZ"
+        structuredData={[
+          organizationData,
+          localBusinessData,
+          serviceStructuredData,
+          breadcrumbStructuredData,
+          portfolioStructuredData,
+          faqStructuredData,
+        ]}
       />
 
       <div className="min-h-screen flex flex-col bg-background text-foreground">
@@ -488,6 +594,66 @@ const CriacaoSites = () => {
                   SOLICITAR PROPOSTA COMERCIAL
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
+              </div>
+            </div>
+          </section>
+
+          {/* SECÇÃO 7 — PERGUNTAS FREQUENTES (SEO B2B & RICH SNIPPETS) */}
+          <section id="perguntas-frequentes" className="py-20 md:py-24 bg-background border-t border-border/60">
+            <div className="container mx-auto px-4">
+              <ScrollReveal>
+                <div className="max-w-3xl mx-auto text-center mb-12">
+                  <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider mb-4">
+                    <HelpCircle className="w-4 h-4" />
+                    Perguntas Frequentes
+                  </div>
+                  <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-4">
+                    Dúvidas Comuns Sobre{" "}
+                    <span className="gradient-text">Websites e Sistemas</span>
+                  </h2>
+                  <p className="text-muted-foreground text-base md:text-lg leading-relaxed">
+                    Respostas directas para empresas que procuram desenvolver um website
+                    profissional, loja online ou sistema personalizado em Moçambique.
+                  </p>
+                </div>
+              </ScrollReveal>
+
+              <div className="max-w-3xl mx-auto">
+                <Accordion type="single" collapsible className="space-y-3">
+                  {b2bFaqs.map((faq, index) => (
+                    <AccordionItem
+                      key={index}
+                      value={`faq-${index}`}
+                      className="border border-border/80 rounded-xl px-5 sm:px-6 bg-card shadow-sm data-[state=open]:border-primary/40 transition-colors"
+                    >
+                      <AccordionTrigger className="text-left font-semibold text-base sm:text-lg hover:no-underline py-5">
+                        {faq.question}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground text-sm sm:text-base leading-relaxed pb-5">
+                        {faq.answer}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              </div>
+
+              {/* Cobertura Geográfica & SEO Local (Links Internos Exclusivos para Websites) */}
+              <div className="max-w-4xl mx-auto mt-14 pt-10 border-t border-border/60 text-center">
+                <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-4">
+                  <MapPin className="w-4 h-4 text-primary" />
+                  Desenvolvimento de Websites e Sistemas em Todo o Moçambique
+                </div>
+                <div className="flex flex-wrap items-center justify-center gap-2.5">
+                  {coverageLocations.map((location) => (
+                    <Link
+                      key={location.path}
+                      to={location.path}
+                      className="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-border bg-muted/40 hover:border-primary/50 hover:bg-primary/10 hover:text-primary transition-colors"
+                    >
+                      Criação de Sites em {location.name}
+                    </Link>
+                  ))}
+                </div>
               </div>
             </div>
           </section>

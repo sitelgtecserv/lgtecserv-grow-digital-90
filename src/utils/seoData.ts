@@ -161,31 +161,86 @@ export const websiteData = {
   }
 };
 
-// Service Schema - Clean & Validated
+// Service Schema - Clean & Validated for Google Rich Results
 export const generateServiceData = (service: {
   name: string;
   description: string;
   url: string;
-  price?: string;
+  price?: string | number;
   duration?: string;
-}) => ({
+  areaServed?: Array<{ "@type": "City" | "Country"; name: string }>;
+  offerCatalogItems?: Array<{ name: string; description: string }>;
+}) => {
+  const numericPrice =
+    typeof service.price === "number"
+      ? service.price
+      : typeof service.price === "string" && /^\d+(\.\d+)?$/.test(service.price.trim())
+      ? Number(service.price.trim())
+      : undefined;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": service.name,
+    "description": service.description,
+    "url": service.url,
+    "provider": localBusinessData,
+    "areaServed": service.areaServed || {
+      "@type": "Country",
+      "name": "Moçambique"
+    },
+    "serviceType": service.name,
+    ...(numericPrice !== undefined
+      ? {
+          "offers": {
+            "@type": "Offer",
+            "price": numericPrice,
+            "priceCurrency": "MZN",
+            "availability": "https://schema.org/InStock",
+            "url": service.url
+          }
+        }
+      : {}),
+    ...(service.offerCatalogItems && service.offerCatalogItems.length > 0
+      ? {
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": service.name,
+            "itemListElement": service.offerCatalogItems.map((item) => ({
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": item.name,
+                "description": item.description
+              }
+            }))
+          }
+        }
+      : {})
+  };
+};
+
+export const generatePortfolioItemListData = (
+  items: Array<{ name: string; description: string; url: string }>
+) => ({
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": service.name,
-  "description": service.description,
-  "url": service.url,
-  "provider": localBusinessData,
-  "areaServed": {
-    "@type": "Country",
-    "name": "Moçambique"
-  },
-  "serviceType": service.name,
-  "offers": service.price ? {
-    "@type": "Offer",
-    "price": service.price,
-    "priceCurrency": "MZN",
-    "availability": "https://schema.org/InStock"
-  } : undefined
+  "@type": "ItemList",
+  "name": "Portfólio de Websites e Sistemas Empresariais — LG TecServ",
+  "itemListElement": items.map((item, index) => ({
+    "@type": "ListItem",
+    "position": index + 1,
+    "item": {
+      "@type": "CreativeWork",
+      "name": item.name,
+      "description": item.description,
+      "url": item.url,
+      "creator": {
+        "@type": "Organization",
+        "name": "LG TecServ",
+        "url": "https://www.lgtecserv.com"
+      }
+    }
+  }))
 });
 
 export const generateBreadcrumbData = (items: Array<{name: string, url: string}>) => ({
